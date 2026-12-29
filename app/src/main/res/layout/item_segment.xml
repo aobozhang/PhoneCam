@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="48dp"
+    android:layout_marginLeft="3dp"
+    android:background="@drawable/bg_segment_item"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center"
+    android:minWidth="64dp"
+    android:paddingLeft="14dp"
+    android:paddingRight="14dp"
+    android:textColor="@color/segment_text"
+    android:textSize="14sp" />
