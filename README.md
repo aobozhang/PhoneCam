@@ -44,6 +44,8 @@ keyPassword=***
 
 没有该文件时生成的 release APK 未签名，仅可用于本地调试构建（`assembleDebug`）。
 
+推送 `v*` 标签会触发 GitHub Actions 签名构建并发布 Release（使用仓库 Secrets：`KEYSTORE`（base64）、`KEYSTORE_PASSWORD`、`KEY_ALIAS`、`KEY_PASSWORD`）。
+
 ## 许可
 
 [MIT](LICENSE)
